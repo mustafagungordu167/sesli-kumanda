@@ -10,6 +10,10 @@ Elini kullanamayan, ama konuşabilen insanlar için yapıldı: felç, ALS, omuri
   <img src="docs/ana.png" width="49%" alt="Ana ekran: aç/kapat anahtarı ve ayarlar">
   <img src="docs/kurulum.png" width="49%" alt="Kurulum ve izinler: her izin yeşil onaylı">
 </p>
+<p>
+  <img src="docs/numaralar.png" width="49%" alt="Numaraları göster: her düğmede sarı numara">
+  <img src="docs/izgara.png" width="49%" alt="Izgara: ekran 40 numaralı kareye bölünür">
+</p>
 
 ## Neden?
 
