@@ -6,6 +6,11 @@ Elini kullanamayan, ama konuşabilen insanlar için yapıldı: felç, ALS, omuri
 
 > *English: Sesli Kumanda ("voice remote") lets people who cannot use their hands control an Android tablet or phone entirely with Turkish voice commands. It uses Android's accessibility service and on-device speech recognition. Free, open source, MIT licensed.*
 
+<p>
+  <img src="docs/ana.png" width="49%" alt="Ana ekran: aç/kapat anahtarı ve ayarlar">
+  <img src="docs/kurulum.png" width="49%" alt="Kurulum ve izinler: her izin yeşil onaylı">
+</p>
+
 ## Neden?
 
 Bu uygulama, yalnızca başını oynatabilen ve konuşabilen bir arkadaşımız için başladı. Kitap okumayı seviyor ama sayfa çevirmek için her seferinde birinin yanına gelmesi gerekiyordu. Denediğimiz hazır çözümler ya Türkçe anlamıyordu, ya da her sözü sohbet sanıp cevap vermeye çalışıyordu.
