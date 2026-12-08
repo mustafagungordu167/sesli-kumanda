@@ -1,0 +1,10 @@
+# derleme çıktıları
+.gradle/
+build/
+*.apk
+# bu bilgisayara özel
+local.properties
+.idea/
+*.iml
+# özel çalışma notları (kişisel bilgiler içerir)
+CLAUDE.md

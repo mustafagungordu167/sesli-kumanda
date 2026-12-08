@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Sesli Kumanda – Komutlar</title>
+<style>
+  @page { size: A4; margin: 14mm 14mm 12mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", Arial, sans-serif; color: #1b1b1f; margin: 0; font-size: 13.5pt; line-height: 1.35; }
+  h1 { font-size: 26pt; margin: 0 0 2mm; letter-spacing: -0.5px; }
+  .alt { color: #555; font-size: 12pt; margin: 0 0 6mm; }
+  .izgara { column-count: 2; column-gap: 7mm; }
+  section { break-inside: avoid; margin-bottom: 5mm; border: 1.2px solid #d9d9e0; border-radius: 4mm; padding: 4mm 5mm 3mm; }
+  h2 { font-size: 15pt; margin: 0 0 2.5mm; display: flex; align-items: center; gap: 2.5mm; }
+  h2 span { display: inline-block; width: 5mm; height: 5mm; border-radius: 50%; }
+  table { width: 100%; border-collapse: collapse; }
+  td { padding: 1.4mm 0; vertical-align: top; border-top: 1px solid #eee; }
+  tr:first-child td { border-top: none; }
+  td.s { font-weight: 700; font-size: 14pt; width: 44%; padding-right: 3mm; }
+  td.n { color: #333; }
+  .ek { display: block; font-weight: 400; font-size: 10.5pt; color: #777; }
+
+  .serit { display: flex; gap: 6mm; flex-wrap: wrap; margin-top: 1mm; }
+  .hap { display: inline-flex; align-items: center; gap: 2.5mm; background: #18181c; color: #fff; border-radius: 10mm; padding: 1.8mm 5mm 1.8mm 2mm; font-size: 12.5pt; }
+  .hap i { width: 6.5mm; height: 6.5mm; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-style: normal; font-weight: 700; font-size: 11pt; }
+  .ipucu { margin-top: 5mm; font-size: 11.5pt; color: #333; background: #fff8d6; border-radius: 3mm; padding: 3mm 5mm; }
+</style>
+</head>
+<body>
+<h1>Sesli Kumanda – Komutlar</h1>
+<p class="alt">Tablete Türkçe ve net söyleyin, her komuttan sonra 1–2 saniye bekleyin.</p>
+
+  <section class="genis" style="margin-bottom:6mm">
+    <h2>Ekranın altındaki şerit ne diyor?</h2>
+    <div class="serit">
+      <span class="hap"><i style="background:#2ec46e">✓</i>kaydır &nbsp;— anlaşıldı</span>
+      <span class="hap"><i style="background:#78787f">?</i>paylaş &nbsp;— anlaşılmadı, tekrar söyleyin</span>
+      <span class="hap"><i style="background:#5c5e8c">☾</i>Uyku modu &nbsp;— “uyan” deyin</span>
+    </div>
+  </section>
+<div class="izgara">
+  <section>
+    <h2><span style="background:#2ec46e"></span>Sayfa ve kaydırma</h2>
+    <table>
+      <tr><td class="s">Sağa</td><td class="n">Sonraki sayfa<span class="ek">sonraki sayfa, sayfayı çevir</span></td></tr>
+      <tr><td class="s">Sola</td><td class="n">Önceki sayfa<span class="ek">önceki sayfa</span></td></tr>
+      <tr><td class="s">Kaydır</td><td class="n">Aşağı, çok kaydırır<span class="ek">aşağı</span></td></tr>
+      <tr><td class="s">Yukarı</td><td class="n">Yukarı, çok kaydırır</td></tr>
+      <tr><td class="s">Biraz kaydır</td><td class="n">Birkaç satır aşağı</td></tr>
+      <tr><td class="s">Biraz yukarı</td><td class="n">Birkaç satır yukarı</td></tr>
+      <tr><td class="s">Bir daha</td><td class="n">Son komutu tekrarlar<span class="ek">tekrar</span></td></tr>
+      <tr><td class="s">Yakınlaştır</td><td class="n">Büyütür; <b>Uzaklaştır</b> küçültür</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2><span style="background:#1565c0"></span>Gezinme ve uygulamalar</h2>
+    <table>
+      <tr><td class="s">Geri</td><td class="n">Bir önceki ekran<span class="ek">geri dön, geri git</span></td></tr>
+      <tr><td class="s">Ana ekran</td><td class="n">Ana ekrana döner</td></tr>
+      <tr><td class="s">… aç</td><td class="n">Uygulamayı açar<span class="ek">YouTube'u aç, galeriyi aç, Chrome'u aç</span></td></tr>
+      <tr><td class="s">Kitabı aç</td><td class="n">Kitap uygulamasını açar</td></tr>
+      <tr><td class="s">Son uygulamalar</td><td class="n">Açık uygulamalar</td></tr>
+      <tr><td class="s">Bildirimler</td><td class="n">Bildirimleri açar</td></tr>
+      <tr><td class="s">Ekranı aç</td><td class="n">Kararmış ekranı yakar; <b>Ekranı kapat</b> kilitler</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2><span style="background:#ffd600"></span>Numaralarla dokunma</h2>
+    <table>
+      <tr><td class="s">Numaraları göster</td><td class="n">Her şeye sarı numara çıkar</td></tr>
+      <tr><td class="s">Yedi</td><td class="n">7 numaraya dokunur<span class="ek">on iki, yirmi üç…</span></td></tr>
+      <tr><td class="s">Yediyi basılı tut</td><td class="n">7 numaraya basılı tutar</td></tr>
+      <tr><td class="s">Yedi sağa</td><td class="n">Mavi numaralı alanın içinde kaydırır<span class="ek">yedi sola, yedi kaydır, yedi yukarı</span></td></tr>
+      <tr><td class="s">Izgara</td><td class="n">Ekranı numaralı karelere böler</td></tr>
+      <tr><td class="s">Numaraları gizle</td><td class="n">Numaraları ve ızgarayı kapatır</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2><span style="background:#8e24aa"></span>Yazı yazma</h2>
+    <table>
+      <tr><td class="s" colspan="2" style="font-weight:400;font-size:12pt">Önce yazı kutusunun numarasını söyleyin.</td></tr>
+      <tr><td class="s">… yaz</td><td class="n">Söyleneni yazar<span class="ek">örnek: kutsal kitap yaz</span></td></tr>
+      <tr><td class="s">Ara</td><td class="n">Arar ya da gönderir</td></tr>
+      <tr><td class="s">Sil</td><td class="n">Son kelimeyi siler</td></tr>
+      <tr><td class="s">Hepsini sil</td><td class="n">Bütün yazıyı siler</td></tr>
+      <tr><td class="s">Klavyeyi kapat</td><td class="n">Klavyeyi indirir</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2><span style="background:#e53935"></span>Ses, video, arama</h2>
+    <table>
+      <tr><td class="s">Sesi aç</td><td class="n">Sesi yükseltir; <b>Sesi kıs</b> alçaltır</td></tr>
+      <tr><td class="s">Durdur</td><td class="n">Videoyu ya da müziği durdurur</td></tr>
+      <tr><td class="s">Oynat</td><td class="n">Devam ettirir<span class="ek">başlat, devam et</span></td></tr>
+      <tr><td class="s">Cevap ver</td><td class="n">Gelen telefon aramasını açar</td></tr>
+      <tr><td class="s">Aramayı kapat</td><td class="n">Aramayı bitirir</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2><span style="background:#5c5e8c"></span>Dinleme</h2>
+    <table>
+      <tr><td class="s">Uyu</td><td class="n">Dinlemeye ara verir<span class="ek">uyku modu, dinlemeyi durdur</span></td></tr>
+      <tr><td class="s">Uyan</td><td class="n">Yeniden dinler, ekranı yakar<span class="ek">dinle, beni dinle</span></td></tr>
+    </table>
+  </section>
+
+<p class="ipucu" style="break-inside:avoid;margin-top:0"><b>İpucu:</b> Kısa sözler bazen kaçabilir. Anlaşılmazsa biraz daha yavaş ve tane tane tekrar söyleyin. Yanında başkası konuşurken komut vermek yanlış anlaşılmaya yol açabilir.</p>
+</div>
+
+
+</body>
+</html>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Uygulama simgesinin ön yüzü (mavi zemin üstünde): erişilebilirlik figürü + altta ses çubukları.
+     108x108 tuval; yuvarlak maskede kesilmesin diye çizim ortadaki ~66'lık alanda. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF" android:pathData="M54,24.1a3.4,3.4 0,1 1,0 6.8a3.4,3.4 0,1 1,0 -6.8z" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="3.7" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M39.8,35.9H68.2M54,35.9V47.7M47.25,63.6L54,47.7L60.75,63.6" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="4.4" android:strokeLineCap="round"
+        android:pathData="M39.6,74.8V79.6M46.8,72.8V81.6M54,70.4V84M61.2,72.8V81.6M68.4,74.8V79.6" />
+</vector>

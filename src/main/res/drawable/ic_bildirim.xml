@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bildirim ve ana ekran simgesi: logodaki figür + ses çubukları, tek renk (logo_on ile aynı çizim, kenarları kırpılmış). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="68" android:viewportHeight="68">
+    <group android:translateX="-20" android:translateY="-20">
+    <path android:fillColor="#FFFFFF" android:pathData="M54,24.1a3.4,3.4 0,1 1,0 6.8a3.4,3.4 0,1 1,0 -6.8z" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="3.7" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M39.8,35.9H68.2M54,35.9V47.7M47.25,63.6L54,47.7L60.75,63.6" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="4.4" android:strokeLineCap="round"
+        android:pathData="M39.6,74.8V79.6M46.8,72.8V81.6M54,70.4V84M61.2,72.8V81.6M68.4,74.8V79.6" />
+    </group>
+</vector>
